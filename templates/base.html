@@ -16,12 +16,18 @@
 <body>
 
     <div class="container">
+        <h1 class="text-success">My Blog</h1>
+        <div class="row">
+            <div class="col-8">
+                {% block content %}
+                {% endblock %}
+            </div>
 
-        {% block content %}
-
-
-
-        {% endblock %}
+            <div class="col-4 bg-gray">
+                <h2>My blog</h2>
+                <p>This is my blog.</p>
+            </div>
+        </div>
     </div>
 
 
