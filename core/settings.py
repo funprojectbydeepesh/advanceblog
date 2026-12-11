@@ -131,3 +131,9 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+EMAIL_HOST = 'stmp.gamil.com'
+EMAIL_HOST_USER = 'maildeepeshmahato89@gmail.com'
+EMAIL_HOST_PASSWORD = 'YOUR_PASSWORD'
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True
